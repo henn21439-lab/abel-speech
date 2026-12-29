@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abel-speech"
+version = "0.1.0"
+description = "A from-scratch, dependency-free text-to-speech engine"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Abel Speech contributors"}]
+
+[project.scripts]
+abel-speech = "abel_speech.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["abel_speech*"]
